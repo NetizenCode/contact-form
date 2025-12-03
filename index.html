@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Contact form</title>
+
+</head>
+<body>
+  <div class="contact-form">
+
+    <h1>Contact Us</h1>
+    <form>
+      <div class="nomenclature">
+        <div class="Name" id="Fname">
+            <label for="name">First Name  *</label>
+            <input type="text" name="first-name" id="full-name"> 
+        </div>
+        
+        <div class="Name" id="Lname">
+          <label for="Last-name">Last Name  *</label>
+          <input type="text" name="" id="last-name">
+        </div>
+      </div>
+
+      <div class="mail" id="mail">
+        <label for="Email-address">Email Address *</label>  
+        <input type="email" name="" id="email-form">
+      </div>
+  
+      <div id="query">
+        <label for="" id="Query">Query Type *</label>
+        <div class="box">
+          <p class="query-box">
+            <input type="radio" name="query type" id="">
+            <label for="radio">General Enquiry</label>
+          </p>
+          <p class="query-box">
+            <input type="radio" name="query type" id="">
+            <label for="radio">Support Request</label>
+          </p>
+        </div>
+      </div>
+        
+      <div class="message">
+        <label for="Message">Message *</label>
+          <textarea name="" 
+          id="textarea" 
+          rows="7"
+          style="width: 100%;"
+          ></textarea>
+      </div> 
+        
+        <div class="consent">
+          <input type="checkbox" name="" id="">
+          <p class="check">I consent to being contacted by the team *</p>
+        </div>
+        
+       <button>Submit</button>
+        
+    </form>
+</div>
+</body>
+</html>
